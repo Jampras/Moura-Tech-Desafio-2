@@ -21,8 +21,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onViewChange }) => 
             <Zap size={20} fill="currentColor" strokeWidth={3} />
           </div>
           <div>
-            <h1 className="font-extrabold text-xl leading-none">MOURA</h1>
-            <p className="text-[10px] font-bold text-blue-200 uppercase tracking-widest leading-none">Portal B2B</p>
+            <h1 className="font-extrabold text-xl leading-none">MOURA TECH</h1>
+            <p className="text-[10px] font-bold text-blue-200 uppercase tracking-widest leading-none">Desafio 2</p>
           </div>
         </div>
 
@@ -31,8 +31,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onViewChange }) => 
           <button
             onClick={() => onViewChange('catalog')}
             className={`flex items-center gap-2 px-4 py-1.5 rounded-md text-sm font-bold transition-all ${currentView === 'catalog'
-                ? 'bg-moura-yellow text-moura-dark shadow-sm'
-                : 'text-blue-200 hover:text-white hover:bg-white/5'
+              ? 'bg-moura-yellow text-moura-dark shadow-sm'
+              : 'text-blue-200 hover:text-white hover:bg-white/5'
               }`}
           >
             <LayoutGrid size={16} /> Catálogo
@@ -40,8 +40,8 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onViewChange }) => 
           <button
             onClick={() => onViewChange('admin')}
             className={`flex items-center gap-2 px-4 py-1.5 rounded-md text-sm font-bold transition-all ${currentView === 'admin'
-                ? 'bg-white text-moura-dark shadow-sm'
-                : 'text-blue-200 hover:text-white hover:bg-white/5'
+              ? 'bg-white text-moura-dark shadow-sm'
+              : 'text-blue-200 hover:text-white hover:bg-white/5'
               }`}
           >
             <Settings size={16} /> Admin

@@ -1,4 +1,4 @@
-# Moura Tech Challenge - B2B Portal
+# Moura Tech
 
 Este projeto é uma aplicação Frontend em React desenvolvida como parte do Tech Challenge. Ela simula um portal B2B para venda de baterias, focando em uma experiência de usuário rica e responsiva.
 
